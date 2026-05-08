@@ -1,0 +1,1381 @@
+{
+  "created_at": "2026-05-03T02:20:59.146Z",
+  "updated_at": "2026-05-03T02:20:59.146Z",
+  "project_dir": "C:\\soutenance\\stage",
+  "total_files": 68,
+  "files": {
+    "backend\\generer_mdp.js": {
+      "path": "backend\\generer_mdp.js",
+      "size": 125,
+      "last_modified": "2026-05-03T01:15:21.405Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "bcryptjs"
+      ],
+      "exports": [],
+      "lines": 5
+    },
+    "backend\\server.js": {
+      "path": "backend\\server.js",
+      "size": 1479,
+      "last_modified": "2026-05-03T01:57:07.745Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "cors",
+        "dotenv",
+        "./src/config/db.js",
+        "./src/routes/authRoutes.js",
+        "./src/routes/offreRoutes.js",
+        "./src/routes/candidatureRoutes.js",
+        "./src/routes/stageRoutes.js",
+        "./src/routes/rapportRoutes.js",
+        "./src/routes/evaluationRoutes.js",
+        "./src/routes/notificationRoutes.js",
+        "./src/routes/statistiqueRoutes.js"
+      ],
+      "exports": [],
+      "lines": 40
+    },
+    "backend\\src\\config\\db.js": {
+      "path": "backend\\src\\config\\db.js",
+      "size": 347,
+      "last_modified": "2026-05-01T23:55:29.724Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "mysql2/promise",
+        "dotenv"
+      ],
+      "exports": [],
+      "lines": 16
+    },
+    "backend\\src\\config\\multer.js": {
+      "path": "backend\\src\\config\\multer.js",
+      "size": 1131,
+      "last_modified": "2026-05-01T23:55:43.880Z",
+      "functions": [
+        {
+          "name": "creerDossier",
+          "line": 5
+        },
+        {
+          "name": "fileFilter",
+          "line": 27
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "multer",
+        "path",
+        "fs"
+      ],
+      "exports": [],
+      "lines": 37
+    },
+    "backend\\src\\controllers\\authController.js": {
+      "path": "backend\\src\\controllers\\authController.js",
+      "size": 1947,
+      "last_modified": "2026-05-02T00:01:46.651Z",
+      "functions": [
+        {
+          "name": "login",
+          "line": 9
+        },
+        {
+          "name": "moProfil",
+          "line": 55
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "../config/db.js",
+        "bcryptjs",
+        "jsonwebtoken",
+        "dotenv"
+      ],
+      "exports": [
+        "login",
+        "moProfil"
+      ],
+      "lines": 68
+    },
+    "backend\\src\\controllers\\candidatureController.js": {
+      "path": "backend\\src\\controllers\\candidatureController.js",
+      "size": 4786,
+      "last_modified": "2026-05-03T01:41:59.890Z",
+      "functions": [
+        {
+          "name": "postuler",
+          "line": 4
+        },
+        {
+          "name": "mesCandidatures",
+          "line": 41
+        },
+        {
+          "name": "candidaturesRecues",
+          "line": 68
+        },
+        {
+          "name": "traiterCandidature",
+          "line": 97
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "../config/db.js"
+      ],
+      "exports": [
+        "postuler",
+        "mesCandidatures",
+        "candidaturesRecues",
+        "traiterCandidature"
+      ],
+      "lines": 137
+    },
+    "backend\\src\\controllers\\conventionController.js": {
+      "path": "backend\\src\\controllers\\conventionController.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.742Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\controllers\\demandeController.js": {
+      "path": "backend\\src\\controllers\\demandeController.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.745Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\controllers\\entrepriseController.js": {
+      "path": "backend\\src\\controllers\\entrepriseController.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.736Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\controllers\\etudiantController.js": {
+      "path": "backend\\src\\controllers\\etudiantController.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.735Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\controllers\\evaluationController.js": {
+      "path": "backend\\src\\controllers\\evaluationController.js",
+      "size": 2780,
+      "last_modified": "2026-05-03T01:54:50.745Z",
+      "functions": [
+        {
+          "name": "soumettreEvaluation",
+          "line": 4
+        },
+        {
+          "name": "moyenne",
+          "line": 34
+        },
+        {
+          "name": "getEvaluation",
+          "line": 64
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "../config/db.js"
+      ],
+      "exports": [
+        "soumettreEvaluation",
+        "getEvaluation"
+      ],
+      "lines": 77
+    },
+    "backend\\src\\controllers\\notificationController.js": {
+      "path": "backend\\src\\controllers\\notificationController.js",
+      "size": 1308,
+      "last_modified": "2026-05-03T01:55:02.241Z",
+      "functions": [
+        {
+          "name": "getMesNotifications",
+          "line": 4
+        },
+        {
+          "name": "marquerLu",
+          "line": 17
+        },
+        {
+          "name": "marquerToutLu",
+          "line": 30
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "../config/db.js"
+      ],
+      "exports": [
+        "getMesNotifications",
+        "marquerLu",
+        "marquerToutLu"
+      ],
+      "lines": 40
+    },
+    "backend\\src\\controllers\\offreController.js": {
+      "path": "backend\\src\\controllers\\offreController.js",
+      "size": 4156,
+      "last_modified": "2026-05-03T01:41:27.606Z",
+      "functions": [
+        {
+          "name": "getOffres",
+          "line": 4
+        },
+        {
+          "name": "getOffreById",
+          "line": 21
+        },
+        {
+          "name": "creerOffre",
+          "line": 41
+        },
+        {
+          "name": "fermerOffre",
+          "line": 76
+        },
+        {
+          "name": "supprimerOffre",
+          "line": 89
+        },
+        {
+          "name": "getOffresEntreprise",
+          "line": 99
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "../config/db.js"
+      ],
+      "exports": [
+        "getOffres",
+        "getOffreById",
+        "creerOffre",
+        "fermerOffre",
+        "supprimerOffre",
+        "getOffresEntreprise"
+      ],
+      "lines": 121
+    },
+    "backend\\src\\controllers\\rapportController.js": {
+      "path": "backend\\src\\controllers\\rapportController.js",
+      "size": 4029,
+      "last_modified": "2026-05-03T01:54:31.245Z",
+      "functions": [
+        {
+          "name": "deposerRapport",
+          "line": 4
+        },
+        {
+          "name": "getRapportsStage",
+          "line": 44
+        },
+        {
+          "name": "getTousLesRapports",
+          "line": 57
+        },
+        {
+          "name": "traiterRapport",
+          "line": 78
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "../config/db.js"
+      ],
+      "exports": [
+        "deposerRapport",
+        "getRapportsStage",
+        "getTousLesRapports",
+        "traiterRapport"
+      ],
+      "lines": 117
+    },
+    "backend\\src\\controllers\\recommandationController.js": {
+      "path": "backend\\src\\controllers\\recommandationController.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.746Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\controllers\\stageController.js": {
+      "path": "backend\\src\\controllers\\stageController.js",
+      "size": 2650,
+      "last_modified": "2026-05-03T01:54:17.525Z",
+      "functions": [
+        {
+          "name": "getTousLesStages",
+          "line": 4
+        },
+        {
+          "name": "getMonStage",
+          "line": 25
+        },
+        {
+          "name": "getMesStagiaires",
+          "line": 57
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "../config/db.js"
+      ],
+      "exports": [
+        "getTousLesStages",
+        "getMonStage",
+        "getMesStagiaires"
+      ],
+      "lines": 83
+    },
+    "backend\\src\\controllers\\statistiqueController.js": {
+      "path": "backend\\src\\controllers\\statistiqueController.js",
+      "size": 2069,
+      "last_modified": "2026-05-03T01:55:13.904Z",
+      "functions": [
+        {
+          "name": "getStatistiques",
+          "line": 3
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "../config/db.js"
+      ],
+      "exports": [
+        "getStatistiques"
+      ],
+      "lines": 46
+    },
+    "backend\\src\\middlewares\\auth.js": {
+      "path": "backend\\src\\middlewares\\auth.js",
+      "size": 593,
+      "last_modified": "2026-05-01T23:55:57.419Z",
+      "functions": [
+        {
+          "name": "auth",
+          "line": 6
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "jsonwebtoken",
+        "dotenv"
+      ],
+      "exports": [],
+      "lines": 24
+    },
+    "backend\\src\\middlewares\\role.js": {
+      "path": "backend\\src\\middlewares\\role.js",
+      "size": 379,
+      "last_modified": "2026-05-01T23:56:09.031Z",
+      "functions": [
+        {
+          "name": "role",
+          "line": 1
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 13
+    },
+    "backend\\src\\routes\\authRoutes.js": {
+      "path": "backend\\src\\routes\\authRoutes.js",
+      "size": 271,
+      "last_modified": "2026-05-02T00:02:15.151Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "../controllers/authController.js",
+        "../middlewares/auth.js"
+      ],
+      "exports": [],
+      "lines": 10
+    },
+    "backend\\src\\routes\\candidatureRoutes.js": {
+      "path": "backend\\src\\routes\\candidatureRoutes.js",
+      "size": 680,
+      "last_modified": "2026-05-03T01:42:19.568Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "../middlewares/auth.js",
+        "../middlewares/role.js",
+        "../config/multer.js"
+      ],
+      "exports": [],
+      "lines": 19
+    },
+    "backend\\src\\routes\\conventionRoutes.js": {
+      "path": "backend\\src\\routes\\conventionRoutes.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.762Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\routes\\demandeRoutes.js": {
+      "path": "backend\\src\\routes\\demandeRoutes.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.765Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\routes\\entrepriseRoutes.js": {
+      "path": "backend\\src\\routes\\entrepriseRoutes.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.753Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\routes\\etudiantRoutes.js": {
+      "path": "backend\\src\\routes\\etudiantRoutes.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.752Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\routes\\evaluationRoutes.js": {
+      "path": "backend\\src\\routes\\evaluationRoutes.js",
+      "size": 388,
+      "last_modified": "2026-05-03T01:56:26.734Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "../controllers/evaluationController.js",
+        "../middlewares/auth.js",
+        "../middlewares/role.js"
+      ],
+      "exports": [],
+      "lines": 11
+    },
+    "backend\\src\\routes\\notificationRoutes.js": {
+      "path": "backend\\src\\routes\\notificationRoutes.js",
+      "size": 373,
+      "last_modified": "2026-05-03T01:56:35.934Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "../controllers/notificationController.js",
+        "../middlewares/auth.js"
+      ],
+      "exports": [],
+      "lines": 11
+    },
+    "backend\\src\\routes\\offreRoutes.js": {
+      "path": "backend\\src\\routes\\offreRoutes.js",
+      "size": 758,
+      "last_modified": "2026-05-03T01:41:48.099Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "../middlewares/auth.js",
+        "../middlewares/role.js"
+      ],
+      "exports": [],
+      "lines": 25
+    },
+    "backend\\src\\routes\\rapportRoutes.js": {
+      "path": "backend\\src\\routes\\rapportRoutes.js",
+      "size": 616,
+      "last_modified": "2026-05-03T01:56:16.942Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "../controllers/rapportController.js",
+        "../middlewares/auth.js",
+        "../middlewares/role.js",
+        "../config/multer.js"
+      ],
+      "exports": [],
+      "lines": 14
+    },
+    "backend\\src\\routes\\recommandationRoutes.js": {
+      "path": "backend\\src\\routes\\recommandationRoutes.js",
+      "size": 0,
+      "last_modified": "2026-05-01T23:52:35.766Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 1
+    },
+    "backend\\src\\routes\\stageRoutes.js": {
+      "path": "backend\\src\\routes\\stageRoutes.js",
+      "size": 477,
+      "last_modified": "2026-05-03T01:55:53.800Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "../controllers/stageController.js",
+        "../middlewares/auth.js",
+        "../middlewares/role.js"
+      ],
+      "exports": [],
+      "lines": 12
+    },
+    "backend\\src\\routes\\statistiqueRoutes.js": {
+      "path": "backend\\src\\routes\\statistiqueRoutes.js",
+      "size": 312,
+      "last_modified": "2026-05-03T01:56:50.221Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "express",
+        "../controllers/statistiqueController.js",
+        "../middlewares/auth.js",
+        "../middlewares/role.js"
+      ],
+      "exports": [],
+      "lines": 10
+    },
+    "frontend\\eslint.config.js": {
+      "path": "frontend\\eslint.config.js",
+      "size": 568,
+      "last_modified": "2026-05-01T00:42:09.206Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "@eslint/js",
+        "globals",
+        "eslint-plugin-react-hooks",
+        "eslint-plugin-react-refresh",
+        "eslint/config"
+      ],
+      "exports": [],
+      "lines": 22
+    },
+    "frontend\\postcss.config.js": {
+      "path": "frontend\\postcss.config.js",
+      "size": 81,
+      "last_modified": "2026-05-01T00:46:22.846Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 7
+    },
+    "frontend\\src\\api\\api.js": {
+      "path": "frontend\\src\\api\\api.js",
+      "size": 3838,
+      "last_modified": "2026-05-03T01:58:17.121Z",
+      "functions": [
+        {
+          "name": "appel",
+          "line": 3
+        },
+        {
+          "name": "apiLogin",
+          "line": 23
+        },
+        {
+          "name": "apiMonProfil",
+          "line": 26
+        },
+        {
+          "name": "apiGetOffres",
+          "line": 32
+        },
+        {
+          "name": "apiGetOffreById",
+          "line": 35
+        },
+        {
+          "name": "apiCreerOffre",
+          "line": 38
+        },
+        {
+          "name": "apiFermerOffre",
+          "line": 41
+        },
+        {
+          "name": "apiSupprimerOffre",
+          "line": 44
+        },
+        {
+          "name": "apiGetOffresEntreprise",
+          "line": 47
+        },
+        {
+          "name": "apiMesCandidatures",
+          "line": 53
+        },
+        {
+          "name": "apiCandidaturesRecues",
+          "line": 56
+        },
+        {
+          "name": "apiTraiterCandidature",
+          "line": 59
+        },
+        {
+          "name": "apiGetMonStage",
+          "line": 65
+        },
+        {
+          "name": "apiGetTousLesStages",
+          "line": 68
+        },
+        {
+          "name": "apiGetMesStagiaires",
+          "line": 71
+        },
+        {
+          "name": "apiGetRapportsStage",
+          "line": 77
+        },
+        {
+          "name": "apiGetTousLesRapports",
+          "line": 80
+        },
+        {
+          "name": "apiTraiterRapport",
+          "line": 83
+        },
+        {
+          "name": "apiSoumettreEvaluation",
+          "line": 89
+        },
+        {
+          "name": "apiGetEvaluation",
+          "line": 92
+        },
+        {
+          "name": "apiGetNotifications",
+          "line": 98
+        },
+        {
+          "name": "apiMarquerLu",
+          "line": 101
+        },
+        {
+          "name": "apiMarquerToutLu",
+          "line": 104
+        },
+        {
+          "name": "apiGetStatistiques",
+          "line": 110
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "apiLogin",
+        "apiMonProfil",
+        "apiGetOffres",
+        "apiGetOffreById",
+        "apiCreerOffre",
+        "apiFermerOffre",
+        "apiSupprimerOffre",
+        "apiGetOffresEntreprise",
+        "apiMesCandidatures",
+        "apiCandidaturesRecues",
+        "apiTraiterCandidature",
+        "apiGetMonStage",
+        "apiGetTousLesStages",
+        "apiGetMesStagiaires",
+        "apiGetRapportsStage",
+        "apiGetTousLesRapports",
+        "apiTraiterRapport",
+        "apiSoumettreEvaluation",
+        "apiGetEvaluation",
+        "apiGetNotifications",
+        "apiMarquerLu",
+        "apiMarquerToutLu",
+        "apiGetStatistiques"
+      ],
+      "lines": 111
+    },
+    "frontend\\src\\App.jsx": {
+      "path": "frontend\\src\\App.jsx",
+      "size": 105,
+      "last_modified": "2026-05-01T00:52:42.046Z",
+      "functions": [
+        {
+          "name": "App",
+          "line": 3
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "./routes/AppRouter"
+      ],
+      "exports": [],
+      "lines": 7
+    },
+    "frontend\\src\\context\\AuthContext.jsx": {
+      "path": "frontend\\src\\context\\AuthContext.jsx",
+      "size": 918,
+      "last_modified": "2026-05-03T01:48:42.029Z",
+      "functions": [
+        {
+          "name": "AuthProvider",
+          "line": 6
+        },
+        {
+          "name": "login",
+          "line": 11
+        },
+        {
+          "name": "logout",
+          "line": 24
+        },
+        {
+          "name": "useAuth",
+          "line": 36
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../api/api"
+      ],
+      "exports": [
+        "AuthProvider",
+        "useAuth"
+      ],
+      "lines": 38
+    },
+    "frontend\\src\\layouts\\LayoutEntreprise.jsx": {
+      "path": "frontend\\src\\layouts\\LayoutEntreprise.jsx",
+      "size": 2570,
+      "last_modified": "2026-05-01T12:12:39.593Z",
+      "functions": [
+        {
+          "name": "handleLogout",
+          "line": 8
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react-router-dom",
+        "../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 72
+    },
+    "frontend\\src\\layouts\\LayoutEtudiant.jsx": {
+      "path": "frontend\\src\\layouts\\LayoutEtudiant.jsx",
+      "size": 2717,
+      "last_modified": "2026-05-01T01:03:49.627Z",
+      "functions": [
+        {
+          "name": "handleLogout",
+          "line": 8
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react-router-dom",
+        "../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 82
+    },
+    "frontend\\src\\layouts\\LayoutPublic.jsx": {
+      "path": "frontend\\src\\layouts\\LayoutPublic.jsx",
+      "size": 88,
+      "last_modified": "2026-05-01T00:55:29.970Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 2
+    },
+    "frontend\\src\\layouts\\LayoutUniversite.jsx": {
+      "path": "frontend\\src\\layouts\\LayoutUniversite.jsx",
+      "size": 2748,
+      "last_modified": "2026-05-01T01:26:48.698Z",
+      "functions": [
+        {
+          "name": "handleLogout",
+          "line": 8
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react-router-dom",
+        "../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 67
+    },
+    "frontend\\src\\main.jsx": {
+      "path": "frontend\\src\\main.jsx",
+      "size": 327,
+      "last_modified": "2026-05-01T00:52:16.452Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-dom/client",
+        "./App.jsx",
+        "./context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 13
+    },
+    "frontend\\src\\pages\\entreprise\\CandidaturesRecues.jsx": {
+      "path": "frontend\\src\\pages\\entreprise\\CandidaturesRecues.jsx",
+      "size": 6753,
+      "last_modified": "2026-05-03T02:06:02.318Z",
+      "functions": [
+        {
+          "name": "charger",
+          "line": 23
+        },
+        {
+          "name": "handleAction",
+          "line": 43
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutEntreprise",
+        "../../api/api",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 171
+    },
+    "frontend\\src\\pages\\entreprise\\DemandeStagiaires.jsx": {
+      "path": "frontend\\src\\pages\\entreprise\\DemandeStagiaires.jsx",
+      "size": 11476,
+      "last_modified": "2026-05-01T23:17:10.370Z",
+      "functions": [
+        {
+          "name": "handleEnvoyer",
+          "line": 28
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutEntreprise"
+      ],
+      "exports": [],
+      "lines": 252
+    },
+    "frontend\\src\\pages\\entreprise\\EvaluationStagiaire.jsx": {
+      "path": "frontend\\src\\pages\\entreprise\\EvaluationStagiaire.jsx",
+      "size": 8527,
+      "last_modified": "2026-05-01T23:29:26.099Z",
+      "functions": [
+        {
+          "name": "handleNote",
+          "line": 60
+        },
+        {
+          "name": "moyenneGenerale",
+          "line": 64
+        },
+        {
+          "name": "handleSoumettre",
+          "line": 71
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../layouts/LayoutEntreprise"
+      ],
+      "exports": [],
+      "lines": 213
+    },
+    "frontend\\src\\pages\\entreprise\\MesOffres.jsx": {
+      "path": "frontend\\src\\pages\\entreprise\\MesOffres.jsx",
+      "size": 11168,
+      "last_modified": "2026-05-01T23:07:10.923Z",
+      "functions": [
+        {
+          "name": "handlePublier",
+          "line": 27
+        },
+        {
+          "name": "handleFermer",
+          "line": 47
+        },
+        {
+          "name": "handleSupprimer",
+          "line": 51
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../layouts/LayoutEntreprise"
+      ],
+      "exports": [],
+      "lines": 240
+    },
+    "frontend\\src\\pages\\entreprise\\MesStagiaires.jsx": {
+      "path": "frontend\\src\\pages\\entreprise\\MesStagiaires.jsx",
+      "size": 8731,
+      "last_modified": "2026-05-01T23:21:28.569Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../layouts/LayoutEntreprise"
+      ],
+      "exports": [],
+      "lines": 219
+    },
+    "frontend\\src\\pages\\entreprise\\TableauDeBordEntreprise.jsx": {
+      "path": "frontend\\src\\pages\\entreprise\\TableauDeBordEntreprise.jsx",
+      "size": 4374,
+      "last_modified": "2026-05-01T23:05:47.016Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "react-router-dom",
+        "../../layouts/LayoutEntreprise",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 98
+    },
+    "frontend\\src\\pages\\etudiant\\DetailOffre.jsx": {
+      "path": "frontend\\src\\pages\\etudiant\\DetailOffre.jsx",
+      "size": 8728,
+      "last_modified": "2026-05-03T02:04:08.117Z",
+      "functions": [
+        {
+          "name": "charger",
+          "line": 22
+        },
+        {
+          "name": "handlePostuler",
+          "line": 35
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../layouts/LayoutEtudiant",
+        "../../api/api",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 232
+    },
+    "frontend\\src\\pages\\etudiant\\ListeOffres.jsx": {
+      "path": "frontend\\src\\pages\\etudiant\\ListeOffres.jsx",
+      "size": 5420,
+      "last_modified": "2026-05-03T01:51:09.538Z",
+      "functions": [
+        {
+          "name": "chargerOffres",
+          "line": 17
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../layouts/LayoutEtudiant",
+        "../../api/api"
+      ],
+      "exports": [],
+      "lines": 132
+    },
+    "frontend\\src\\pages\\etudiant\\MesCandidatures.jsx": {
+      "path": "frontend\\src\\pages\\etudiant\\MesCandidatures.jsx",
+      "size": 5862,
+      "last_modified": "2026-05-03T01:51:22.347Z",
+      "functions": [
+        {
+          "name": "charger",
+          "line": 21
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../layouts/LayoutEtudiant",
+        "../../api/api",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 141
+    },
+    "frontend\\src\\pages\\etudiant\\MesNotifications.jsx": {
+      "path": "frontend\\src\\pages\\etudiant\\MesNotifications.jsx",
+      "size": 5964,
+      "last_modified": "2026-05-01T01:20:56.089Z",
+      "functions": [
+        {
+          "name": "marquerToutLu",
+          "line": 92
+        },
+        {
+          "name": "marquerLu",
+          "line": 96
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutEtudiant",
+        "react-router-dom"
+      ],
+      "exports": [],
+      "lines": 198
+    },
+    "frontend\\src\\pages\\etudiant\\MonStageEnCours.jsx": {
+      "path": "frontend\\src\\pages\\etudiant\\MonStageEnCours.jsx",
+      "size": 10759,
+      "last_modified": "2026-05-03T02:04:38.598Z",
+      "functions": [
+        {
+          "name": "charger",
+          "line": 25
+        },
+        {
+          "name": "handleDepot",
+          "line": 40
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutEtudiant",
+        "../../api/api",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 256
+    },
+    "frontend\\src\\pages\\etudiant\\TableauDeBordEtudiant.jsx": {
+      "path": "frontend\\src\\pages\\etudiant\\TableauDeBordEtudiant.jsx",
+      "size": 4530,
+      "last_modified": "2026-05-01T01:11:17.095Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "react-router-dom",
+        "../../layouts/LayoutEtudiant",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 109
+    },
+    "frontend\\src\\pages\\public\\Accueil.jsx": {
+      "path": "frontend\\src\\pages\\public\\Accueil.jsx",
+      "size": 6454,
+      "last_modified": "2026-05-01T23:31:28.304Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "react-router-dom"
+      ],
+      "exports": [],
+      "lines": 163
+    },
+    "frontend\\src\\pages\\public\\Connexion.jsx": {
+      "path": "frontend\\src\\pages\\public\\Connexion.jsx",
+      "size": 3839,
+      "last_modified": "2026-05-03T01:49:19.898Z",
+      "functions": [
+        {
+          "name": "handleConnexion",
+          "line": 12
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 93
+    },
+    "frontend\\src\\pages\\universite\\GestionConventions.jsx": {
+      "path": "frontend\\src\\pages\\universite\\GestionConventions.jsx",
+      "size": 11999,
+      "last_modified": "2026-05-01T11:57:49.618Z",
+      "functions": [
+        {
+          "name": "handleGenerer",
+          "line": 36
+        },
+        {
+          "name": "handleTelecharger",
+          "line": 62
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutUniversite"
+      ],
+      "exports": [],
+      "lines": 255
+    },
+    "frontend\\src\\pages\\universite\\GestionEntreprises.jsx": {
+      "path": "frontend\\src\\pages\\universite\\GestionEntreprises.jsx",
+      "size": 10139,
+      "last_modified": "2026-05-01T11:48:55.443Z",
+      "functions": [
+        {
+          "name": "handleAjouter",
+          "line": 26
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutUniversite"
+      ],
+      "exports": [],
+      "lines": 215
+    },
+    "frontend\\src\\pages\\universite\\GestionEtudiants.jsx": {
+      "path": "frontend\\src\\pages\\universite\\GestionEtudiants.jsx",
+      "size": 10365,
+      "last_modified": "2026-05-01T11:41:10.159Z",
+      "functions": [
+        {
+          "name": "handleAjouter",
+          "line": 43
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../layouts/LayoutUniversite"
+      ],
+      "exports": [],
+      "lines": 229
+    },
+    "frontend\\src\\pages\\universite\\ProfilEtudiant.jsx": {
+      "path": "frontend\\src\\pages\\universite\\ProfilEtudiant.jsx",
+      "size": 12321,
+      "last_modified": "2026-05-01T11:43:25.538Z",
+      "functions": [
+        {
+          "name": "handleRecommander",
+          "line": 80
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../../layouts/LayoutUniversite"
+      ],
+      "exports": [],
+      "lines": 262
+    },
+    "frontend\\src\\pages\\universite\\PublicationOffres.jsx": {
+      "path": "frontend\\src\\pages\\universite\\PublicationOffres.jsx",
+      "size": 11102,
+      "last_modified": "2026-05-01T11:51:16.505Z",
+      "functions": [
+        {
+          "name": "handlePublier",
+          "line": 58
+        },
+        {
+          "name": "handleFermer",
+          "line": 77
+        },
+        {
+          "name": "handleSupprimer",
+          "line": 81
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutUniversite"
+      ],
+      "exports": [],
+      "lines": 264
+    },
+    "frontend\\src\\pages\\universite\\Statistiques.jsx": {
+      "path": "frontend\\src\\pages\\universite\\Statistiques.jsx",
+      "size": 6044,
+      "last_modified": "2026-05-03T01:58:48.360Z",
+      "functions": [
+        {
+          "name": "charger",
+          "line": 12
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutUniversite",
+        "../../api/api",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 148
+    },
+    "frontend\\src\\pages\\universite\\SuiviStages.jsx": {
+      "path": "frontend\\src\\pages\\universite\\SuiviStages.jsx",
+      "size": 8491,
+      "last_modified": "2026-05-01T11:53:21.842Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutUniversite"
+      ],
+      "exports": [],
+      "lines": 169
+    },
+    "frontend\\src\\pages\\universite\\TableauDeBordUniversite.jsx": {
+      "path": "frontend\\src\\pages\\universite\\TableauDeBordUniversite.jsx",
+      "size": 4383,
+      "last_modified": "2026-05-01T01:43:28.932Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "react-router-dom",
+        "../../layouts/LayoutUniversite",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 98
+    },
+    "frontend\\src\\pages\\universite\\ValidationRapports.jsx": {
+      "path": "frontend\\src\\pages\\universite\\ValidationRapports.jsx",
+      "size": 8485,
+      "last_modified": "2026-05-03T02:05:04.001Z",
+      "functions": [
+        {
+          "name": "charger",
+          "line": 26
+        },
+        {
+          "name": "handleAction",
+          "line": 46
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react",
+        "../../layouts/LayoutUniversite",
+        "../../api/api",
+        "../../context/AuthContext"
+      ],
+      "exports": [],
+      "lines": 205
+    },
+    "frontend\\src\\routes\\AppRouter.jsx": {
+      "path": "frontend\\src\\routes\\AppRouter.jsx",
+      "size": 5672,
+      "last_modified": "2026-05-01T00:51:47.168Z",
+      "functions": [
+        {
+          "name": "RouteProtegee",
+          "line": 36
+        }
+      ],
+      "classes": [],
+      "imports": [
+        "react-router-dom",
+        "../context/AuthContext",
+        "../pages/public/Accueil",
+        "../pages/public/Connexion",
+        "../pages/etudiant/TableauDeBordEtudiant",
+        "../pages/etudiant/ListeOffres",
+        "../pages/etudiant/DetailOffre",
+        "../pages/etudiant/MesCandidatures",
+        "../pages/etudiant/MonStageEnCours",
+        "../pages/etudiant/MesNotifications",
+        "../pages/universite/TableauDeBordUniversite",
+        "../pages/universite/GestionEtudiants",
+        "../pages/universite/ProfilEtudiant",
+        "../pages/universite/GestionEntreprises",
+        "../pages/universite/PublicationOffres",
+        "../pages/universite/SuiviStages",
+        "../pages/universite/ValidationRapports",
+        "../pages/universite/GestionConventions",
+        "../pages/universite/Statistiques",
+        "../pages/entreprise/TableauDeBordEntreprise",
+        "../pages/entreprise/MesOffres",
+        "../pages/entreprise/CandidaturesRecues",
+        "../pages/entreprise/DemandeStagiaires",
+        "../pages/entreprise/MesStagiaires",
+        "../pages/entreprise/EvaluationStagiaire"
+      ],
+      "exports": [],
+      "lines": 127
+    },
+    "frontend\\tailwind.config.js": {
+      "path": "frontend\\tailwind.config.js",
+      "size": 183,
+      "last_modified": "2026-05-01T00:46:22.846Z",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "lines": 12
+    },
+    "frontend\\vite.config.js": {
+      "path": "frontend\\vite.config.js",
+      "size": 161,
+      "last_modified": "2026-05-01T00:42:09.237Z",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        "vite",
+        "@vitejs/plugin-react"
+      ],
+      "exports": [],
+      "lines": 8
+    }
+  }
+}
